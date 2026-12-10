@@ -1,4 +1,4 @@
-﻿# Irene Rosie - JSON-Driven Personal Portfolio
+﻿# IRENE ROSE T. IDEA - Personal Portfolio
 **Course:** IT 110 - CSFV1 - Final Project
 
 ## Description
