@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Personal portfolio built with HTML, CSS, JavaScript and JSON."
+    />
+    <title>Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Sedgwick+Ave+Display&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <nav aria-label="Main navigation">
+        <a class="logo" href="#home" id="logo">IRENE</a>
+
+        <button
+          class="menu-btn"
+          id="menu-btn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          Menu
+        </button>
+
+        <ul class="hederbar" id="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About me</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Work</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="btns">
+          <button class="btn" id="theme-btn" type="button" aria-pressed="false">
+            Dark mode
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <p class="status" id="status" role="status">Loading portfolio...</p>
+
+      <section class="wrapper" id="home" aria-labelledby="hero-title">
+        <div class="intro">
+          <div class="hero-photo" id="hero-photo"></div>
+
+          <h1 id="hero-title"></h1>
+
+          <p class="role" id="hero-role"></p>
+
+          <p class="hhh" id="hero-lines"></p>
+
+          <div class="actions">
+            <a class="wow" id="hero-cta" href="#projects"></a>
+            <p id="hero-message"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel" id="about" aria-labelledby="about-title">
+        <h2 id="about-title">About me</h2>
+        <div class="about-grid">
+          <div id="about-text"></div>
+          <article class="card" id="hobbies">
+            <h3>Hobbies and interests</h3>
+            <ul id="about-interests"></ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel" id="skills" aria-labelledby="skills-title">
+        <div class="skills-layout">
+          <div class="skills-intro">
+            <h2 id="skills-title">My Skills</h2>
+            <p id="skills-intro"></p>
+          </div>
+          <ol class="skills-steps" id="skills-list"></ol>
+        </div>
+      </section>
+
+      <section class="panel" id="projects" aria-labelledby="projects-title">
+        <div class="work-layout">
+          <div class="work-intro">
+            <h2 id="projects-title">Featured Work</h2>
+            <p id="work-intro"></p>
+            <div
+              class="filters"
+              id="project-filters"
+              role="group"
+              aria-label="Filter projects by technology"
+            ></div>
+          </div>
+          <div class="work-cards" id="projects-list"></div>
+        </div>
+      </section>
+
+      <section class="panel" id="education" aria-labelledby="education-title">
+        <h2 id="education-title">Education</h2>
+        <div class="grid" id="education-list"></div>
+      </section>
+
+      <section class="band band-4" id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <p id="contact-message"></p>
+        <a class="btn contact-email" id="contact-email" href="#"></a>
+        <ul class="contact-list" id="contact-list"></ul>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="footer"></footer>
+
+    <button
+      class="to-top"
+      id="to-top"
+      type="button"
+      aria-label="Back to top"
+      hidden
+    >
+      Top
+    </button>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

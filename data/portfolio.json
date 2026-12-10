@@ -1,0 +1,103 @@
+{
+  "personalInfo": {
+    "logo": "IRI",
+    "fullName": "Irene Rose Idea",
+    "role": "IT student and aspiring front-end developer",
+    "heroLines": [
+      "I build things for FUN!!!.",
+      "Clean code, through design.",
+      "Always learning. Always improving."
+    ],
+    "heroMessage": "Let's do something fun and exciting together!",
+    "ctaText": "View my work",
+    "ctaLink": "#projects",
+    "email": "ireneroseidea321@gmail.com",
+    "profileImage": "images/profile.jpg",
+    "profileAlt": "Photo of Irene Rosie",
+    "workIntro": "Class exercises and prototypes I built while learning web development.",
+    "skillsIntro": "Tools and languages I use to build websites.",
+    "about": {
+      "intro": "I'm an IT student at Caraga State University who loves turning ideas into fun, clean and usable websites.",
+      "background": "I started with simple HTML pages and slowly moved into CSS layouts and JavaScript. Everything I show here is a class exercise or prototype.",
+      "interests": [
+        "Web design",
+        "Coding for fun",
+        "Listening to music",
+        "Watching movies",
+        "Learning new things"
+      ],
+      "goals": "I want to become a front-end developer who builds accessible and creative websites."
+    }
+  },
+  "socialLinks": [
+    {
+      "name": "Facebook",
+      "url": "https://www.facebook.com/share/1CkLkC3mYq/",
+      "label": "Facebook profile"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/rosienuit.i/",
+      "label": "Instagram profile"
+    },
+    {
+      "name": "Email",
+      "url": "mailto:ireneroseidea@gmail.com",
+      "label": "Send me an email"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Front-End",
+      "items": ["HTML5", "CSS3", "JavaScript", "Responsive design"]
+    },
+    {
+      "category": "Tools",
+      "items": ["Git and GitHub", "VS Code", "Chrome DevTools"]
+    },
+    {
+      "category": "Design",
+      "items": ["Typography", "Color palettes", "Layout"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University - Main Campus",
+      "program": "Bachelor of Science in Information Technology",
+      "years": "2023 - Present",
+      "description": "Caraga State University is a public state university in Butuan City, Agusan del Norte, with its main campus in Ampayon. I am taking up Bachelor of Science in Information Technology here."
+    },
+    {
+      "institution": "Butuan City School of Arts and Trades",
+      "program": "General Academic Strand (GAS) - Senior High School",
+      "years": "2022 - 2024",
+      "description": "I completed senior high school under the General Academic Strand at Butuan City School of Arts and Trades in Butuan City, Agusan del Norte."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Personal Portfolio (IT 110 Final)",
+      "description": "This website. All content is loaded from one JSON file and drawn with JavaScript.",
+      "image": "images/project1.png",
+      "imageAlt": "Screenshot of my portfolio home page",
+      "technologies": ["HTML5", "CSS3", "JavaScript", "JSON"],
+      "link": "https://github.com/your-username/your-repo"
+    },
+    {
+      "title": "Profile-Site (ITE 18 Project)",
+      "description": "This is an activity website. It was built with Nuxt.js.",
+      "image": "images/project2.png",
+      "imageAlt": "Screenshot of my Profile-Site project",
+      "technologies": ["Vue.js", "Nuxt.js"],
+      "link": "https://github.com/irenerosie-web/Profile-Site-ITE-18-Project-.git"
+    },
+    {
+      "title": "Calculator (IT 110 Project)",
+      "description": "A calculator built with HTML and CSS.",
+      "image": "images/project3.png",
+      "imageAlt": "Screenshot of my calculator project",
+      "technologies": ["HTML5", "CSS3"],
+      "link": "https://github.com/irenerosie-web/Calculator.git"
+    }
+  ]
+}
